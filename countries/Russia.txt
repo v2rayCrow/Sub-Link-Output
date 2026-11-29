@@ -1,1 +1,1 @@
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.12:5269?security=reality&pbk=dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ&sid=9473acb8aaf08627&fp=chrome&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=/#Russia%20%F0%9F%87%B7%F0%9F%87%BA
+vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@201.51.11.65:443?encryption=none&flow=xtls-rprx-vision&headerType=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&pbk=GiDgVRVYrTkv1mZJeFVWkr736Iey2kqLM6L0eUbffV8&security=reality&sni=absolute-disaster.org&type=tcp&fp=chrome#Russia%20%F0%9F%87%B7%F0%9F%87%BA
