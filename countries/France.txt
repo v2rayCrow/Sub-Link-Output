@@ -1,1 +1,0 @@
-vless://085537b0-9060-48a2-b6bc-4fe6ba71c802@54.37.136.194:2053?encryption=none&fp=&pbk=pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8&security=reality&sid=cc7bef2d25bcaed0&sni=www.apple.com&type=tcp#France%20%F0%9F%87%AB%F0%9F%87%B7
