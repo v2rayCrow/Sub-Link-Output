@@ -1,0 +1,1 @@
+vless://254c0d38-c3b3-46cc-879b-b16191c1a7fb@45.15.186.177:23545?security=reality&type=tcp&sni=fi-1.udpstream.shop&fp=chrome&flow=xtls-rprx-vision&sid=4c9499e6fc251e0c&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0#Cyprus%20%F0%9F%87%A8%F0%9F%87%BE
