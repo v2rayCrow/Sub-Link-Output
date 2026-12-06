@@ -1,0 +1,1 @@
+vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=erp.earsheen.com&fp=chrome&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394&type=tcp#South%20Korea%20%F0%9F%87%B0%F0%9F%87%B7
