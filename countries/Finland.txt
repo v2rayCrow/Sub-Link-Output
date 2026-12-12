@@ -1,1 +1,1 @@
-vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@5.222.1.72:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&security=reality&sid=1b2a3f&sni=app66.killershop.shop&type=tcp#Finland%20%F0%9F%87%AB%F0%9F%87%AE
+vless://1b7f90cf-1fb9-4457-892a-a4c4eef01a9b@5.222.1.72:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=app66.killershop.shop&pbk=JC22U77q6jkMdLSaJHu21s8dhQ-eVqhEYU2zVWmUgR8&sid=1b2a3f&type=tcp&headerType=none#Finland%20%F0%9F%87%AB%F0%9F%87%AE
