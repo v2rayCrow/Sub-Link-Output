@@ -1,1 +1,0 @@
-vless://34c54270-9f99-4b87-9a84-6967430ea396@81.163.21.33:9443?security=reality&encryption=none&pbk=6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=wf9.sondore.com&sid=911debda80e7b51b#Russia%20%F0%9F%87%B7%F0%9F%87%BA
