@@ -1,1 +1,2 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.87.58:19999#Austria%20%F0%9F%87%A6%F0%9F%87%B9
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@138.124.210.73:443?security=reality&encryption=none&pbk=7nKRFsR28FK7lR96GZAZGFm5rxjV3q7TPHveo2UbjGA&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.external.exit68.eclipsecore.is&sid=e8bc02c22ef256ee#Austria%20%F0%9F%87%A6%F0%9F%87%B9
