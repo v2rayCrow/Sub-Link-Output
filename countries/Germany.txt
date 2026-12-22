@@ -1,8 +1,6 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.177.109.34:19999#Germany%20%F0%9F%87%A9%F0%9F%87%AA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-de3540.shopingggg.ir:19999#Germany%20%F0%9F%87%A9%F0%9F%87%AA
-ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6YmVnZHhhYW4yc2RvZHppbw==@139.162.158.227:8080#Germany%20%F0%9F%87%A9%F0%9F%87%AA
-ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6NTFvcnVwZXVhanIzZTdqZg==@139.162.177.117:443#Germany%20%F0%9F%87%A9%F0%9F%87%AA
+ss://eGNoYWNoYTIwLWlldGYtcG9seTEzMDU6NTFvcnVwZXVhanIzZTdqZg@139.162.177.117:443#Germany%20%F0%9F%87%A9%F0%9F%87%AA
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@145.79.177.201:8388#Germany%20%F0%9F%87%A9%F0%9F%87%AA
 vless://1e938e70-de83-4ab3-94dd-7413e5341366@151.241.173.112:443?encryption=none&flow=xtls-rprx-vision&pbk=v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk&security=reality&sid=8a8fb1485bee7c6b&sni=www.apple.com&type=tcp#Germany%20%F0%9F%87%A9%F0%9F%87%AA
 vless://1ea86880-a42a-4aa5-a8c7-7365596ce932@188.40.20.154:8080?flow=xtls-rprx-vision&fp=chrome&pbk=TIdh1S4dJGGurVVbUSUn935zr2eVH7VKVxN90GBbC3k&security=reality&sid=02b5f434b264&sni=beta.www.cloudflare.com&spx=/7b6a8482db13233&support-x25519mlkem768=true#Germany%20%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@145.79.177.201:8388#Germany%20%F0%9F%87%A9%F0%9F%87%AA
-vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:2087?security=reality&encryption=none&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#Germany%20%F0%9F%87%A9%F0%9F%87%AA
