@@ -1,2 +1,1 @@
-vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&security=reality&sid=35743ad235e9b7aa&sni=6eceedt.tr2.safetunn.shop&type=tcp#T%C3%BCrkiye%20%F0%9F%87%B9%F0%9F%87%B7
 vless://41b1216b-01ba-4da7-83b1-4c7b69c4b213@sawyers-debrief.sports-streams.org:443?security=reality&encryption=none&pbk=6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com#T%C3%BCrkiye%20%F0%9F%87%B9%F0%9F%87%B7
