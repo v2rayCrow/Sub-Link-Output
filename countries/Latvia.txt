@@ -1,0 +1,1 @@
+vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?security=reality&encryption=none&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&host=%2F%3F--v2rayNplus--v2rayNplus--v2rayNplus--v2rayNplus--&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=0487227ce0c90d69#Latvia%20%F0%9F%87%B1%F0%9F%87%BB
