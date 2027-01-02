@@ -1,1 +1,2 @@
 vless://c41d4411-a8d7-4ac4-83ed-4f0398f171ed@31.76.104.19:2083?path=%2Fvless-ws&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com#Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
+vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?mode=auto&path=%2Fxh&security=tls&alpn=h2&encryption=none&insecure=0&host=ch2.skskks.top&fp=chrome&type=xhttp&allowInsecure=0&sni=ch2.skskks.top#Switzerland%20%F0%9F%87%A8%F0%9F%87%AD
